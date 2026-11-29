@@ -1,13 +1,13 @@
 {
   "schemaVersion": "2026-09-11",
-  "snapshotId": "snapshot-2026-11-24-1795914321498-partial",
-  "snapshotPath": "snapshots/snapshot-2026-11-24-1795914321498-partial.json",
-  "snapshotUrl": "data/snapshots/snapshot-2026-11-24-1795914321498-partial.json",
-  "contentHash": "7b53eb4ca7197333aec7c8b2ca7eec7efd82a1f6f83e5037822f38ef6a281816",
+  "snapshotId": "snapshot-2026-11-24-1795957468314",
+  "snapshotPath": "snapshots/snapshot-2026-11-24-1795957468314.json",
+  "snapshotUrl": "data/snapshots/snapshot-2026-11-24-1795957468314.json",
+  "contentHash": "5286c535e9c5bb8665b3445b652583d964253c20afbfe60c7dbab4d76fdd0751",
   "sourceUpdatedAt": "2026-11-24",
   "snapshotPublishedAt": "2026-11-25T12:00:00.000Z",
   "scheduledCadenceMinutes": 240,
-  "status": "partial",
+  "status": "current",
   "summary": {
     "totalCases": 12052,
     "totalDeaths": 5908,
