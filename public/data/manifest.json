@@ -1,16 +1,16 @@
 {
   "schemaVersion": "2026-09-11",
-  "snapshotId": "snapshot-2026-11-24-1795957468314",
-  "snapshotPath": "snapshots/snapshot-2026-11-24-1795957468314.json",
-  "snapshotUrl": "data/snapshots/snapshot-2026-11-24-1795957468314.json",
-  "contentHash": "5286c535e9c5bb8665b3445b652583d964253c20afbfe60c7dbab4d76fdd0751",
-  "sourceUpdatedAt": "2026-11-24",
-  "snapshotPublishedAt": "2026-11-25T12:00:00.000Z",
+  "snapshotId": "snapshot-2026-11-26-1796137701567",
+  "snapshotPath": "snapshots/snapshot-2026-11-26-1796137701567.json",
+  "snapshotUrl": "data/snapshots/snapshot-2026-11-26-1796137701567.json",
+  "contentHash": "818ff1026508316c2078a48518c845d6ca65aa6cd1b86c0c493c12d1e205f637",
+  "sourceUpdatedAt": "2026-11-26",
+  "snapshotPublishedAt": "2026-11-27T12:00:00.000Z",
   "scheduledCadenceMinutes": 240,
   "status": "current",
   "summary": {
-    "totalCases": 12052,
-    "totalDeaths": 5908,
+    "totalCases": 12207,
+    "totalDeaths": 5982,
     "affectedCountriesCount": 5
   }
 }
