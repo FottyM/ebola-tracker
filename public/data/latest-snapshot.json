@@ -1,19 +1,19 @@
 {
   "schemaVersion": "1.0.0",
-  "snapshotId": "snapshot-2026-12-02-1796627373423-partial",
+  "snapshotId": "snapshot-2026-12-04-1796679205569-partial",
   "status": "partial",
   "scheduledCadenceMinutes": 240,
-  "generatedAt": "2026-12-07T07:09:33.423Z",
+  "generatedAt": "2026-12-07T21:33:25.569Z",
   "summary": {
-    "totalCases": 12581,
-    "totalDeaths": 6213,
-    "overallCfr": "49.4%",
+    "totalCases": 12699,
+    "totalDeaths": 6293,
+    "overallCfr": "49.6%",
     "affectedCountriesCount": 5,
-    "lastReportDate": "2026-12-02"
+    "lastReportDate": "2026-12-06"
   },
   "observations": [
     {
-      "id": "COD:National:2026-12-02",
+      "id": "COD:National:2026-12-04",
       "geographicPrecision": "country",
       "country": {
         "iso3": "COD",
@@ -23,23 +23,23 @@
       "healthZone": null,
       "city": null,
       "metrics": {
-        "confirmedCases": 12550,
-        "confirmedDeaths": 6209,
-        "recovered": 3512
+        "confirmedCases": 12668,
+        "confirmedDeaths": 6289,
+        "recovered": 3565
       },
       "provenance": {
         "sourceId": "who-acute-event",
         "publisher": "World Health Organization",
         "sourceUrl": "https://www.who.int/emergencies/alert-and-response",
-        "recordIdentifier": "COD-2026-12-02"
+        "recordIdentifier": "COD-2026-12-04"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-02",
+        "sourceUpdatedAt": "2026-12-04",
         "publishedAt": null,
-        "fetchedAt": "2026-12-07T07:09:32.279Z"
+        "fetchedAt": "2026-12-07T21:33:23.876Z"
       },
       "classification": "affected",
-      "note": "WHO country report as of 2026-12-02. Country totals; subnational locations are not reported by this source."
+      "note": "WHO country report as of 2026-12-04. Country totals; subnational locations are not reported by this source."
     },
     {
       "id": "COD:Ituri:2026-12-01",
@@ -2513,7 +2513,7 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-07-21",
         "publishedAt": null,
-        "fetchedAt": "2026-12-07T07:09:32.279Z"
+        "fetchedAt": "2026-12-07T21:33:23.876Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-07-21. Country totals; subnational locations are not reported by this source."
@@ -2542,13 +2542,13 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-07-06",
         "publishedAt": null,
-        "fetchedAt": "2026-12-07T07:09:32.279Z"
+        "fetchedAt": "2026-12-07T21:33:23.876Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-07-06. Country totals; subnational locations are not reported by this source."
     },
     {
-      "id": "KEN:National:2026-11-30",
+      "id": "KEN:National:2026-12-06",
       "geographicPrecision": "country",
       "country": {
         "iso3": "KEN",
@@ -2566,15 +2566,15 @@
         "sourceId": "who-acute-event",
         "publisher": "World Health Organization",
         "sourceUrl": "https://www.who.int/emergencies/alert-and-response",
-        "recordIdentifier": "KEN-2026-11-30"
+        "recordIdentifier": "KEN-2026-12-06"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-11-30",
+        "sourceUpdatedAt": "2026-12-06",
         "publishedAt": null,
-        "fetchedAt": "2026-12-07T07:09:32.279Z"
+        "fetchedAt": "2026-12-07T21:33:23.876Z"
       },
       "classification": "affected",
-      "note": "WHO country report as of 2026-11-30. Country totals; subnational locations are not reported by this source."
+      "note": "WHO country report as of 2026-12-06. Country totals; subnational locations are not reported by this source."
     },
     {
       "id": "NGA:National:2026-11-12",
@@ -2600,20 +2600,13 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-11-12",
         "publishedAt": null,
-        "fetchedAt": "2026-12-07T07:09:32.279Z"
+        "fetchedAt": "2026-12-07T21:33:23.876Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-11-12. Country totals; subnational locations are not reported by this source."
     }
   ],
   "epiCurve": [
-    {
-      "week": "W17",
-      "reportingDate": "2026-09-06",
-      "weeklyCases": 586,
-      "weeklyDeaths": 276,
-      "sourceUrl": "https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-bundibugyo-virus-disease-outbreak-0"
-    },
     {
       "week": "W18",
       "reportingDate": "2026-09-13",
@@ -2666,12 +2659,12 @@
     {
       "sourceId": "who-acute-event",
       "status": "Live (validated)",
-      "lastSuccessAt": "2026-12-07T07:09:33.423Z"
+      "lastSuccessAt": "2026-12-07T21:33:25.569Z"
     },
     {
       "sourceId": "who-afro-weekly",
       "status": "Live (validated)",
-      "lastSuccessAt": "2026-12-07T07:09:33.423Z"
+      "lastSuccessAt": "2026-12-07T21:33:25.569Z"
     }
   ]
 }

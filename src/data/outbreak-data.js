@@ -2,12 +2,12 @@
 export const defaultOutbreakData = {
   status: "partial",
   summary: {
-    totalCases: 12581,
-    totalDeaths: 6213,
-    overallCfr: "49.4%",
+    totalCases: 12699,
+    totalDeaths: 6293,
+    overallCfr: "49.6%",
     affectedCountriesCount: 5,
-    lastUpdated: "2026-12-07T07:09:33.423Z",
-    lastReportDate: "2026-12-02",
+    lastUpdated: "2026-12-07T21:33:25.569Z",
+    lastReportDate: "2026-12-06",
   },
   locations: [
     {
@@ -1353,8 +1353,8 @@ export const defaultOutbreakData = {
       center: [0.1764, 37.8877],
       classification: "affected",
       sourceUrl: "https://www.who.int/emergencies/alert-and-response",
-      lastReported: "2026-11-30",
-      note: "WHO country report as of 2026-11-30. Country totals; subnational locations are not reported by this source.",
+      lastReported: "2026-12-06",
+      note: "WHO country report as of 2026-12-06. Country totals; subnational locations are not reported by this source.",
     },
     {
       country: "Nigeria",
@@ -1373,14 +1373,6 @@ export const defaultOutbreakData = {
     },
   ],
   epiCurve: [
-    {
-      week: "W17",
-      reportingDate: "2026-09-06",
-      weeklyCases: 586,
-      weeklyDeaths: 276,
-      sourceUrl:
-        "https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-bundibugyo-virus-disease-outbreak-0",
-    },
     {
       week: "W18",
       reportingDate: "2026-09-13",
@@ -1449,7 +1441,7 @@ export const defaultOutbreakData = {
       status: "Active Portal",
     },
   },
-  snapshotId: "snapshot-2026-12-02-1796627373423-partial",
+  snapshotId: "snapshot-2026-12-04-1796679205569-partial",
 };
 
 export default defaultOutbreakData;
