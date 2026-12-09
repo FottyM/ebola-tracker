@@ -6,8 +6,8 @@ export const defaultOutbreakData = {
     totalDeaths: 6389,
     overallCfr: "49.6%",
     affectedCountriesCount: 5,
-    lastUpdated: "2026-12-08T10:24:03.553Z",
-    lastReportDate: "2026-12-07",
+    lastUpdated: "2026-12-09T10:29:27.031Z",
+    lastReportDate: "2026-12-08",
   },
   locations: [
     {
@@ -1370,8 +1370,8 @@ export const defaultOutbreakData = {
       center: [0.1764, 37.8877],
       classification: "affected",
       sourceUrl: "https://www.who.int/emergencies/alert-and-response",
-      lastReported: "2026-12-07",
-      note: "WHO country report as of 2026-12-07. Country totals; subnational locations are not reported by this source.",
+      lastReported: "2026-12-08",
+      note: "WHO country report as of 2026-12-08. Country totals; subnational locations are not reported by this source.",
     },
     {
       country: "Nigeria",
@@ -1458,7 +1458,7 @@ export const defaultOutbreakData = {
       status: "Active Portal",
     },
   },
-  snapshotId: "snapshot-2026-12-06-1796725443553",
+  snapshotId: "snapshot-2026-12-06-1796812167031",
 };
 
 export default defaultOutbreakData;

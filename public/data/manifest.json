@@ -1,9 +1,9 @@
 {
   "schemaVersion": "2026-09-11",
-  "snapshotId": "snapshot-2026-12-06-1796725443553",
-  "snapshotPath": "snapshots/snapshot-2026-12-06-1796725443553.json",
-  "snapshotUrl": "data/snapshots/snapshot-2026-12-06-1796725443553.json",
-  "contentHash": "075bf07629580e3e135a04cfb22677379c4bd9ed1d50fac4ef66553bd5231985",
+  "snapshotId": "snapshot-2026-12-06-1796812167031",
+  "snapshotPath": "snapshots/snapshot-2026-12-06-1796812167031.json",
+  "snapshotUrl": "data/snapshots/snapshot-2026-12-06-1796812167031.json",
+  "contentHash": "e0618f331a85dc0406f0abf7cc09ca4cfcdadfaac6b6c60b170c3fb107685a58",
   "sourceUpdatedAt": "2026-12-06",
   "snapshotPublishedAt": "2026-12-07T12:00:00.000Z",
   "scheduledCadenceMinutes": 240,
