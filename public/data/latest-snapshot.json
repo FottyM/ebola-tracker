@@ -1,19 +1,19 @@
 {
   "schemaVersion": "1.0.0",
-  "snapshotId": "snapshot-2026-12-12-1797392070421-partial",
-  "status": "partial",
+  "snapshotId": "snapshot-2026-12-13-1797433901655",
+  "status": "current",
   "scheduledCadenceMinutes": 240,
-  "generatedAt": "2026-12-16T03:34:30.421Z",
+  "generatedAt": "2026-12-16T15:11:41.655Z",
   "summary": {
-    "totalCases": 13241,
-    "totalDeaths": 6602,
+    "totalCases": 13309,
+    "totalDeaths": 6639,
     "overallCfr": "49.9%",
     "affectedCountriesCount": 5,
-    "lastReportDate": "2026-12-13"
+    "lastReportDate": "2026-12-15"
   },
   "observations": [
     {
-      "id": "COD:National:2026-12-12",
+      "id": "COD:National:2026-12-13",
       "geographicPrecision": "country",
       "country": {
         "iso3": "COD",
@@ -23,26 +23,26 @@
       "healthZone": null,
       "city": null,
       "metrics": {
-        "confirmedCases": 13210,
-        "confirmedDeaths": 6598,
-        "recovered": 3721
+        "confirmedCases": 13278,
+        "confirmedDeaths": 6635,
+        "newConfirmedCases": 67,
+        "recovered": 3735
       },
       "provenance": {
-        "sourceId": "who-acute-event",
-        "publisher": "World Health Organization",
-        "sourceUrl": "https://www.who.int/emergencies/alert-and-response",
-        "recordIdentifier": "COD-2026-12-12"
+        "sourceId": "drc-insp-sitrep",
+        "publisher": "Ministère de la Santé Publique / INSP",
+        "sourceUrl": "https://sante.gouv.cd/documents/sitreps",
+        "recordIdentifier": "SitRep-213-2026-12-13"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-12",
-        "publishedAt": null,
-        "fetchedAt": "2026-12-16T03:34:29.299Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
-      "classification": "affected",
-      "note": "WHO country report as of 2026-12-12. Country totals; subnational locations are not reported by this source."
+      "classification": "affected"
     },
     {
-      "id": "COD:Ituri:2026-12-11",
+      "id": "COD:Ituri:2026-12-13",
       "geographicPrecision": "province",
       "country": {
         "iso3": "COD",
@@ -54,25 +54,25 @@
       "healthZone": null,
       "city": null,
       "metrics": {
-        "confirmedCases": 8576,
-        "confirmedDeaths": 4085,
-        "newConfirmedCases": 22
+        "confirmedCases": 8605,
+        "confirmedDeaths": 4104,
+        "newConfirmedCases": 15
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
         "sourceUrl": "https://sante.gouv.cd/documents/sitreps",
-        "recordIdentifier": "SitRep-211-Ituri"
+        "recordIdentifier": "SitRep-213-Ituri"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:2026-12-11",
+      "id": "COD:Nord-Kivu:2026-12-13",
       "geographicPrecision": "province",
       "country": {
         "iso3": "COD",
@@ -84,25 +84,25 @@
       "healthZone": null,
       "city": null,
       "metrics": {
-        "confirmedCases": 3828,
-        "confirmedDeaths": 2193,
-        "newConfirmedCases": 29
+        "confirmedCases": 3914,
+        "confirmedDeaths": 2233,
+        "newConfirmedCases": 51
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
         "sourceUrl": "https://sante.gouv.cd/documents/sitreps",
-        "recordIdentifier": "SitRep-211-Nord-Kivu"
+        "recordIdentifier": "SitRep-213-Nord-Kivu"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Haut-Uele:2026-12-11",
+      "id": "COD:Haut-Uele:2026-12-13",
       "geographicPrecision": "province",
       "country": {
         "iso3": "COD",
@@ -114,25 +114,25 @@
       "healthZone": null,
       "city": null,
       "metrics": {
-        "confirmedCases": 605,
+        "confirmedCases": 609,
         "confirmedDeaths": 252,
-        "newConfirmedCases": 2
+        "newConfirmedCases": 1
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
         "sourceUrl": "https://sante.gouv.cd/documents/sitreps",
-        "recordIdentifier": "SitRep-211-Haut-Uele"
+        "recordIdentifier": "SitRep-213-Haut-Uele"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Tshopo:2026-12-11",
+      "id": "COD:Tshopo:2026-12-13",
       "geographicPrecision": "province",
       "country": {
         "iso3": "COD",
@@ -152,17 +152,17 @@
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
         "sourceUrl": "https://sante.gouv.cd/documents/sitreps",
-        "recordIdentifier": "SitRep-211-Tshopo"
+        "recordIdentifier": "SitRep-213-Tshopo"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Sud-Kivu:2026-12-11",
+      "id": "COD:Sud-Kivu:2026-12-13",
       "geographicPrecision": "province",
       "country": {
         "iso3": "COD",
@@ -182,17 +182,17 @@
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
         "sourceUrl": "https://sante.gouv.cd/documents/sitreps",
-        "recordIdentifier": "SitRep-211-Sud-Kivu"
+        "recordIdentifier": "SitRep-213-Sud-Kivu"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Bas-Uele:2026-12-11",
+      "id": "COD:Bas-Uele:2026-12-13",
       "geographicPrecision": "province",
       "country": {
         "iso3": "COD",
@@ -212,17 +212,17 @@
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
         "sourceUrl": "https://sante.gouv.cd/documents/sitreps",
-        "recordIdentifier": "SitRep-211-Bas-Uele"
+        "recordIdentifier": "SitRep-213-Bas-Uele"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Sud-Ubangi:2026-12-11",
+      "id": "COD:Sud-Ubangi:2026-12-13",
       "geographicPrecision": "province",
       "country": {
         "iso3": "COD",
@@ -242,17 +242,17 @@
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
         "sourceUrl": "https://sante.gouv.cd/documents/sitreps",
-        "recordIdentifier": "SitRep-211-Sud-Ubangi"
+        "recordIdentifier": "SitRep-213-Sud-Ubangi"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Ubangi:2026-12-11",
+      "id": "COD:Nord-Ubangi:2026-12-13",
       "geographicPrecision": "province",
       "country": {
         "iso3": "COD",
@@ -272,17 +272,17 @@
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
         "sourceUrl": "https://sante.gouv.cd/documents/sitreps",
-        "recordIdentifier": "SitRep-211-Nord-Ubangi"
+        "recordIdentifier": "SitRep-213-Nord-Ubangi"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Adja:2026-12-11",
+      "id": "COD:Ituri:Adja:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -303,18 +303,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Adja"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Adja"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Aru:2026-12-11",
+      "id": "COD:Ituri:Aru:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -335,18 +335,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Aru"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Aru"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Ariwara:2026-12-11",
+      "id": "COD:Ituri:Ariwara:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -367,18 +367,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Ariwara"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Ariwara"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Aungba:2026-12-11",
+      "id": "COD:Ituri:Aungba:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -399,18 +399,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Aungba"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Aungba"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Bambu:2026-12-11",
+      "id": "COD:Ituri:Bambu:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -424,25 +424,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 221,
-        "confirmedDeaths": 51,
-        "newConfirmedCases": 0
+        "confirmedCases": 223,
+        "confirmedDeaths": 52,
+        "newConfirmedCases": 1
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Bambu"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Bambu"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Boga:2026-12-11",
+      "id": "COD:Ituri:Boga:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -463,18 +463,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Boga"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Boga"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Bunia:2026-12-11",
+      "id": "COD:Ituri:Bunia:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -488,25 +488,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 2269,
-        "confirmedDeaths": 842,
+        "confirmedCases": 2275,
+        "confirmedDeaths": 845,
         "newConfirmedCases": 4
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Bunia"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Bunia"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Damas:2026-12-11",
+      "id": "COD:Ituri:Damas:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -527,18 +527,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Damas"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Damas"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Drodro:2026-12-11",
+      "id": "COD:Ituri:Drodro:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -559,18 +559,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Drodro"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Drodro"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Fataki:2026-12-11",
+      "id": "COD:Ituri:Fataki:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -585,24 +585,24 @@
       "city": null,
       "metrics": {
         "confirmedCases": 99,
-        "confirmedDeaths": 32,
+        "confirmedDeaths": 33,
         "newConfirmedCases": 0
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Fataki"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Fataki"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Gethy:2026-12-11",
+      "id": "COD:Ituri:Gethy:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -623,18 +623,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Gethy"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Gethy"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Kambala:2026-12-11",
+      "id": "COD:Ituri:Kambala:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -655,18 +655,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Kambala"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Kambala"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Kilo:2026-12-11",
+      "id": "COD:Ituri:Kilo:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -687,18 +687,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Kilo"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Kilo"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Komanda:2026-12-11",
+      "id": "COD:Ituri:Komanda:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -719,18 +719,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Komanda"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Komanda"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Lita:2026-12-11",
+      "id": "COD:Ituri:Lita:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -751,18 +751,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Lita"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Lita"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Logo:2026-12-11",
+      "id": "COD:Ituri:Logo:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -783,18 +783,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Logo"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Logo"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Lolwa:2026-12-11",
+      "id": "COD:Ituri:Lolwa:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -808,25 +808,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 47,
+        "confirmedCases": 49,
         "confirmedDeaths": 12,
         "newConfirmedCases": 0
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Lolwa"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Lolwa"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Mahagi:2026-12-11",
+      "id": "COD:Ituri:Mahagi:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -847,18 +847,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Mahagi"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Mahagi"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Mambasa:2026-12-11",
+      "id": "COD:Ituri:Mambasa:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -872,25 +872,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 215,
-        "confirmedDeaths": 125,
-        "newConfirmedCases": 2
+        "confirmedCases": 217,
+        "confirmedDeaths": 128,
+        "newConfirmedCases": 1
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Mambasa"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Mambasa"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Mandima:2026-12-11",
+      "id": "COD:Ituri:Mandima:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -904,25 +904,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 787,
-        "confirmedDeaths": 392,
-        "newConfirmedCases": 7
+        "confirmedCases": 792,
+        "confirmedDeaths": 394,
+        "newConfirmedCases": 1
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Mandima"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Mandima"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Mangala:2026-12-11",
+      "id": "COD:Ituri:Mangala:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -936,25 +936,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 497,
+        "confirmedCases": 498,
         "confirmedDeaths": 195,
-        "newConfirmedCases": 2
+        "newConfirmedCases": 1
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Mangala"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Mangala"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Mongbwalu:2026-12-11",
+      "id": "COD:Ituri:Mongbwalu:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -968,25 +968,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 766,
-        "confirmedDeaths": 385,
-        "newConfirmedCases": 1
+        "confirmedCases": 769,
+        "confirmedDeaths": 387,
+        "newConfirmedCases": 3
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Mongbwalu"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Mongbwalu"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Nia-Nia:2026-12-11",
+      "id": "COD:Ituri:Nia-Nia:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1007,18 +1007,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Nia-Nia"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Nia-Nia"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Nizi:2026-12-11",
+      "id": "COD:Ituri:Nizi:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1032,25 +1032,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 940,
+        "confirmedCases": 942,
         "confirmedDeaths": 357,
-        "newConfirmedCases": 4
+        "newConfirmedCases": 0
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Nizi"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Nizi"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Nyankunde:2026-12-11",
+      "id": "COD:Ituri:Nyankunde:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1071,18 +1071,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Nyankunde"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Nyankunde"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Rimba:2026-12-11",
+      "id": "COD:Ituri:Rimba:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1103,18 +1103,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Rimba"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Rimba"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Rwampara:2026-12-11",
+      "id": "COD:Ituri:Rwampara:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1128,25 +1128,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 1328,
-        "confirmedDeaths": 516,
-        "newConfirmedCases": 2
+        "confirmedCases": 1334,
+        "confirmedDeaths": 523,
+        "newConfirmedCases": 4
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Rwampara"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Rwampara"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Ituri:Tchomia:2026-12-11",
+      "id": "COD:Ituri:Tchomia:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1167,18 +1167,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Ituri-Tchomia"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Ituri-Tchomia"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:Beni:2026-12-11",
+      "id": "COD:Nord-Kivu:Beni:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1192,25 +1192,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 1333,
-        "confirmedDeaths": 870,
-        "newConfirmedCases": 9
+        "confirmedCases": 1373,
+        "confirmedDeaths": 893,
+        "newConfirmedCases": 26
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Nord-Kivu-Beni"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Kivu-Beni"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:Biena:2026-12-11",
+      "id": "COD:Nord-Kivu:Biena:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1231,18 +1231,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Nord-Kivu-Biena"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Kivu-Biena"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:Butembo:2026-12-11",
+      "id": "COD:Nord-Kivu:Butembo:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1256,25 +1256,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 381,
-        "confirmedDeaths": 237,
+        "confirmedCases": 382,
+        "confirmedDeaths": 238,
         "newConfirmedCases": 0
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Nord-Kivu-Butembo"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Kivu-Butembo"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:Goma:2026-12-11",
+      "id": "COD:Nord-Kivu:Goma:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1295,18 +1295,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Nord-Kivu-Goma"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Kivu-Goma"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:Kalunguta:2026-12-11",
+      "id": "COD:Nord-Kivu:Kalunguta:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1320,25 +1320,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 152,
+        "confirmedCases": 154,
         "confirmedDeaths": 80,
         "newConfirmedCases": 1
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Nord-Kivu-Kalunguta"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Kivu-Kalunguta"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:Katwa:2026-12-11",
+      "id": "COD:Nord-Kivu:Katwa:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1352,25 +1352,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 764,
-        "confirmedDeaths": 504,
-        "newConfirmedCases": 6
+        "confirmedCases": 779,
+        "confirmedDeaths": 509,
+        "newConfirmedCases": 7
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Nord-Kivu-Katwa"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Kivu-Katwa"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:Kayna:2026-12-11",
+      "id": "COD:Nord-Kivu:Kayna:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1391,18 +1391,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Nord-Kivu-Kayna"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Kivu-Kayna"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:Kyondo:2026-12-11",
+      "id": "COD:Nord-Kivu:Kyondo:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1416,25 +1416,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 77,
+        "confirmedCases": 79,
         "confirmedDeaths": 31,
-        "newConfirmedCases": 0
+        "newConfirmedCases": 2
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Nord-Kivu-Kyondo"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Kivu-Kyondo"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:Kibirizi:2026-12-11",
+      "id": "COD:Nord-Kivu:Kibirizi:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1455,18 +1455,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Nord-Kivu-Kibirizi"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Kivu-Kibirizi"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:Lubero:2026-12-11",
+      "id": "COD:Nord-Kivu:Lubero:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1482,23 +1482,23 @@
       "metrics": {
         "confirmedCases": 58,
         "confirmedDeaths": 25,
-        "newConfirmedCases": 1
+        "newConfirmedCases": 0
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Nord-Kivu-Lubero"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Kivu-Lubero"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:Mabalako:2026-12-11",
+      "id": "COD:Nord-Kivu:Mabalako:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1512,25 +1512,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 186,
-        "confirmedDeaths": 68,
-        "newConfirmedCases": 2
+        "confirmedCases": 191,
+        "confirmedDeaths": 71,
+        "newConfirmedCases": 3
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Nord-Kivu-Mabalako"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Kivu-Mabalako"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:Alimbongo:2026-12-11",
+      "id": "COD:Nord-Kivu:Alimbongo:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1551,18 +1551,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Nord-Kivu-Alimbongo"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Kivu-Alimbongo"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:Manguredjipa:2026-12-11",
+      "id": "COD:Nord-Kivu:Manguredjipa:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1583,18 +1583,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Nord-Kivu-Manguredjipa"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Kivu-Manguredjipa"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:Masereka:2026-12-11",
+      "id": "COD:Nord-Kivu:Masereka:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1610,23 +1610,23 @@
       "metrics": {
         "confirmedCases": 79,
         "confirmedDeaths": 25,
-        "newConfirmedCases": 1
+        "newConfirmedCases": 0
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Nord-Kivu-Masereka"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Kivu-Masereka"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:Musienene:2026-12-11",
+      "id": "COD:Nord-Kivu:Musienene:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1640,25 +1640,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 218,
+        "confirmedCases": 221,
         "confirmedDeaths": 110,
-        "newConfirmedCases": 4
+        "newConfirmedCases": 3
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Nord-Kivu-Musienene"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Kivu-Musienene"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:Mutwanga:2026-12-11",
+      "id": "COD:Nord-Kivu:Mutwanga:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1672,25 +1672,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 215,
-        "confirmedDeaths": 90,
-        "newConfirmedCases": 5
+        "confirmedCases": 221,
+        "confirmedDeaths": 94,
+        "newConfirmedCases": 4
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Nord-Kivu-Mutwanga"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Kivu-Mutwanga"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:Oicha:2026-12-11",
+      "id": "COD:Nord-Kivu:Oicha:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1704,25 +1704,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 227,
-        "confirmedDeaths": 99,
-        "newConfirmedCases": 0
+        "confirmedCases": 237,
+        "confirmedDeaths": 103,
+        "newConfirmedCases": 4
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Nord-Kivu-Oicha"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Kivu-Oicha"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Nord-Kivu:Vuhovi:2026-12-11",
+      "id": "COD:Nord-Kivu:Vuhovi:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1736,25 +1736,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 77,
+        "confirmedCases": 79,
         "confirmedDeaths": 28,
-        "newConfirmedCases": 0
+        "newConfirmedCases": 1
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Nord-Kivu-Vuhovi"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Kivu-Vuhovi"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Haut-Uele:Boma Mangbetu:2026-12-11",
+      "id": "COD:Haut-Uele:Boma Mangbetu:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1775,18 +1775,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Haut-Uele-Boma Mangbetu"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Haut-Uele-Boma Mangbetu"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Haut-Uele:Dungu:2026-12-11",
+      "id": "COD:Haut-Uele:Dungu:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1807,18 +1807,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Haut-Uele-Dungu"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Haut-Uele-Dungu"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Haut-Uele:Gombari:2026-12-11",
+      "id": "COD:Haut-Uele:Gombari:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1839,18 +1839,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Haut-Uele-Gombari"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Haut-Uele-Gombari"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Haut-Uele:Isiro:2026-12-11",
+      "id": "COD:Haut-Uele:Isiro:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1864,25 +1864,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 130,
+        "confirmedCases": 131,
         "confirmedDeaths": 62,
         "newConfirmedCases": 0
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Haut-Uele-Isiro"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Haut-Uele-Isiro"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Haut-Uele:Watsa:2026-12-11",
+      "id": "COD:Haut-Uele:Watsa:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1896,25 +1896,25 @@
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 29,
+        "confirmedCases": 32,
         "confirmedDeaths": 7,
-        "newConfirmedCases": 0
+        "newConfirmedCases": 1
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Haut-Uele-Watsa"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Haut-Uele-Watsa"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Haut-Uele:Pawa:2026-12-11",
+      "id": "COD:Haut-Uele:Pawa:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1935,18 +1935,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Haut-Uele-Pawa"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Haut-Uele-Pawa"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Haut-Uele:Rungu:2026-12-11",
+      "id": "COD:Haut-Uele:Rungu:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1967,18 +1967,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Haut-Uele-Rungu"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Haut-Uele-Rungu"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Haut-Uele:Wamba:2026-12-11",
+      "id": "COD:Haut-Uele:Wamba:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -1994,23 +1994,23 @@
       "metrics": {
         "confirmedCases": 210,
         "confirmedDeaths": 73,
-        "newConfirmedCases": 2
+        "newConfirmedCases": 0
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Haut-Uele-Wamba"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Haut-Uele-Wamba"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Tshopo:Bafwasende:2026-12-11",
+      "id": "COD:Tshopo:Bafwasende:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -2031,18 +2031,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Tshopo-Bafwasende"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Tshopo-Bafwasende"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Tshopo:Kabondo:2026-12-11",
+      "id": "COD:Tshopo:Kabondo:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -2063,18 +2063,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Tshopo-Kabondo"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Tshopo-Kabondo"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Tshopo:Lubunga:2026-12-11",
+      "id": "COD:Tshopo:Lubunga:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -2095,18 +2095,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Tshopo-Lubunga"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Tshopo-Lubunga"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Tshopo:Makiso-Kisangani:2026-12-11",
+      "id": "COD:Tshopo:Makiso-Kisangani:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -2127,18 +2127,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Tshopo-Makiso-Kisangani"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Tshopo-Makiso-Kisangani"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Tshopo:Mangobo:2026-12-11",
+      "id": "COD:Tshopo:Mangobo:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -2159,18 +2159,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Tshopo-Mangobo"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Tshopo-Mangobo"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Tshopo:Tshopo:2026-12-11",
+      "id": "COD:Tshopo:Tshopo:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -2191,18 +2191,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Tshopo-Tshopo"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Tshopo-Tshopo"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Tshopo:Wanie-Rukula:2026-12-11",
+      "id": "COD:Tshopo:Wanie-Rukula:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -2223,18 +2223,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Tshopo-Wanie-Rukula"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Tshopo-Wanie-Rukula"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Sud-Kivu:Miti-Murhesa:2026-12-11",
+      "id": "COD:Sud-Kivu:Miti-Murhesa:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -2255,18 +2255,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Sud-Kivu-Miti-Murhesa"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Sud-Kivu-Miti-Murhesa"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Bas-Uele:Buta:2026-12-11",
+      "id": "COD:Bas-Uele:Buta:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -2287,18 +2287,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Bas-Uele-Buta"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Bas-Uele-Buta"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Bas-Uele:Viadana:2026-12-11",
+      "id": "COD:Bas-Uele:Viadana:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -2319,18 +2319,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Bas-Uele-Viadana"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Bas-Uele-Viadana"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Bas-Uele:Dakwa:2026-12-11",
+      "id": "COD:Bas-Uele:Dakwa:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -2351,18 +2351,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Bas-Uele-Dakwa"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Bas-Uele-Dakwa"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Bas-Uele:Ganga:2026-12-11",
+      "id": "COD:Bas-Uele:Ganga:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -2383,18 +2383,18 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Bas-Uele-Ganga"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Bas-Uele-Ganga"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Sud-Ubangi:Bulu:2026-12-11",
+      "id": "COD:Sud-Ubangi:Bulu:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
@@ -2415,89 +2415,57 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Sud-Ubangi-Bulu"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Sud-Ubangi-Bulu"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Sud-Ubangi:Nord Ubangi:2026-12-11",
+      "id": "COD:Nord-Ubangi:Wapinda:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
         "name": "Democratic Republic of the Congo"
       },
       "province": {
-        "name": "Sud-Ubangi"
-      },
-      "healthZone": {
-        "name": "Nord Ubangi"
-      },
-      "city": null,
-      "metrics": {
-        "confirmedCases": 10,
-        "confirmedDeaths": 1,
-        "newConfirmedCases": 0
-      },
-      "provenance": {
-        "sourceId": "drc-insp-sitrep",
-        "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Sud-Ubangi-Nord Ubangi"
-      },
-      "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
-      },
-      "classification": "affected"
-    },
-    {
-      "id": "COD:Sud-Ubangi:Wapinda:2026-12-11",
-      "geographicPrecision": "health-zone",
-      "country": {
-        "iso3": "COD",
-        "name": "Democratic Republic of the Congo"
-      },
-      "province": {
-        "name": "Sud-Ubangi"
+        "name": "Nord-Ubangi"
       },
       "healthZone": {
         "name": "Wapinda"
       },
       "city": null,
       "metrics": {
-        "confirmedCases": 6,
-        "confirmedDeaths": 1,
+        "confirmedCases": 7,
+        "confirmedDeaths": 2,
         "newConfirmedCases": 0
       },
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Sud-Ubangi-Wapinda"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Ubangi-Wapinda"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
     {
-      "id": "COD:Sud-Ubangi:Yakoma:2026-12-11",
+      "id": "COD:Nord-Ubangi:Yakoma:2026-12-13",
       "geographicPrecision": "health-zone",
       "country": {
         "iso3": "COD",
         "name": "Democratic Republic of the Congo"
       },
       "province": {
-        "name": "Sud-Ubangi"
+        "name": "Nord-Ubangi"
       },
       "healthZone": {
         "name": "Yakoma"
@@ -2511,13 +2479,13 @@
       "provenance": {
         "sourceId": "drc-insp-sitrep",
         "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
-        "recordIdentifier": "SitRep-211-Sud-Ubangi-Yakoma"
+        "sourceUrl": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_213_13-12-2026.pdf",
+        "recordIdentifier": "SitRep-213-Nord-Ubangi-Yakoma"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-13",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "fetchedAt": "2026-12-16T15:11:41.655Z"
       },
       "classification": "affected"
     },
@@ -2545,7 +2513,7 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-07-21",
         "publishedAt": null,
-        "fetchedAt": "2026-12-16T03:34:29.299Z"
+        "fetchedAt": "2026-12-16T15:11:40.038Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-07-21. Country totals; subnational locations are not reported by this source."
@@ -2574,13 +2542,13 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-07-06",
         "publishedAt": null,
-        "fetchedAt": "2026-12-16T03:34:29.299Z"
+        "fetchedAt": "2026-12-16T15:11:40.038Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-07-06. Country totals; subnational locations are not reported by this source."
     },
     {
-      "id": "KEN:National:2026-12-13",
+      "id": "KEN:National:2026-12-15",
       "geographicPrecision": "country",
       "country": {
         "iso3": "KEN",
@@ -2598,15 +2566,15 @@
         "sourceId": "who-acute-event",
         "publisher": "World Health Organization",
         "sourceUrl": "https://www.who.int/emergencies/alert-and-response",
-        "recordIdentifier": "KEN-2026-12-13"
+        "recordIdentifier": "KEN-2026-12-15"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-13",
+        "sourceUpdatedAt": "2026-12-15",
         "publishedAt": null,
-        "fetchedAt": "2026-12-16T03:34:29.299Z"
+        "fetchedAt": "2026-12-16T15:11:40.038Z"
       },
       "classification": "affected",
-      "note": "WHO country report as of 2026-12-13. Country totals; subnational locations are not reported by this source."
+      "note": "WHO country report as of 2026-12-15. Country totals; subnational locations are not reported by this source."
     },
     {
       "id": "NGA:National:2026-12-07",
@@ -2632,20 +2600,13 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-12-07",
         "publishedAt": null,
-        "fetchedAt": "2026-12-16T03:34:29.299Z"
+        "fetchedAt": "2026-12-16T15:11:40.038Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-12-07. Country totals; subnational locations are not reported by this source."
     }
   ],
   "epiCurve": [
-    {
-      "week": "W18",
-      "reportingDate": "2026-09-13",
-      "weeklyCases": 572,
-      "weeklyDeaths": 284,
-      "sourceUrl": "https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-bundibugyo-virus-disease-outbreak-3"
-    },
     {
       "week": "W19",
       "reportingDate": "2026-09-20",
@@ -2685,18 +2646,18 @@
   "sourceHealth": [
     {
       "sourceId": "drc-insp-sitrep",
-      "status": "Stale (last-known-good)",
-      "lastSuccessAt": "2026-12-15T04:42:54.448Z"
+      "status": "Live (validated)",
+      "lastSuccessAt": "2026-12-16T15:11:41.655Z"
     },
     {
       "sourceId": "who-acute-event",
       "status": "Live (validated)",
-      "lastSuccessAt": "2026-12-16T03:34:30.422Z"
+      "lastSuccessAt": "2026-12-16T15:11:41.655Z"
     },
     {
       "sourceId": "who-afro-weekly",
       "status": "Live (validated)",
-      "lastSuccessAt": "2026-12-16T03:34:30.422Z"
+      "lastSuccessAt": "2026-12-16T15:11:41.655Z"
     }
   ]
 }
