@@ -1,19 +1,19 @@
 {
   "schemaVersion": "1.0.0",
-  "snapshotId": "snapshot-2026-12-11-1797309774448",
-  "status": "current",
+  "snapshotId": "snapshot-2026-12-12-1797392070421-partial",
+  "status": "partial",
   "scheduledCadenceMinutes": 240,
-  "generatedAt": "2026-12-15T04:42:54.448Z",
+  "generatedAt": "2026-12-16T03:34:30.421Z",
   "summary": {
-    "totalCases": 13190,
-    "totalDeaths": 6580,
+    "totalCases": 13241,
+    "totalDeaths": 6602,
     "overallCfr": "49.9%",
     "affectedCountriesCount": 5,
     "lastReportDate": "2026-12-13"
   },
   "observations": [
     {
-      "id": "COD:National:2026-12-11",
+      "id": "COD:National:2026-12-12",
       "geographicPrecision": "country",
       "country": {
         "iso3": "COD",
@@ -23,23 +23,23 @@
       "healthZone": null,
       "city": null,
       "metrics": {
-        "confirmedCases": 13159,
-        "confirmedDeaths": 6576,
-        "newConfirmedCases": 53,
-        "recovered": 3715
+        "confirmedCases": 13210,
+        "confirmedDeaths": 6598,
+        "recovered": 3721
       },
       "provenance": {
-        "sourceId": "drc-insp-sitrep",
-        "publisher": "Ministère de la Santé Publique / INSP",
-        "sourceUrl": "https://sante.gouv.cd/documents/sitreps",
-        "recordIdentifier": "SitRep-211-2026-12-11"
+        "sourceId": "who-acute-event",
+        "publisher": "World Health Organization",
+        "sourceUrl": "https://www.who.int/emergencies/alert-and-response",
+        "recordIdentifier": "COD-2026-12-12"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-11",
-        "publishedAt": "2026-12-12T12:00:00.000Z",
-        "fetchedAt": "2026-12-15T04:42:54.447Z"
+        "sourceUpdatedAt": "2026-12-12",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-16T03:34:29.299Z"
       },
-      "classification": "affected"
+      "classification": "affected",
+      "note": "WHO country report as of 2026-12-12. Country totals; subnational locations are not reported by this source."
     },
     {
       "id": "COD:Ituri:2026-12-11",
@@ -2545,7 +2545,7 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-07-21",
         "publishedAt": null,
-        "fetchedAt": "2026-12-15T04:42:52.440Z"
+        "fetchedAt": "2026-12-16T03:34:29.299Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-07-21. Country totals; subnational locations are not reported by this source."
@@ -2574,7 +2574,7 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-07-06",
         "publishedAt": null,
-        "fetchedAt": "2026-12-15T04:42:52.440Z"
+        "fetchedAt": "2026-12-16T03:34:29.299Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-07-06. Country totals; subnational locations are not reported by this source."
@@ -2603,7 +2603,7 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-12-13",
         "publishedAt": null,
-        "fetchedAt": "2026-12-15T04:42:52.440Z"
+        "fetchedAt": "2026-12-16T03:34:29.299Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-12-13. Country totals; subnational locations are not reported by this source."
@@ -2632,7 +2632,7 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-12-07",
         "publishedAt": null,
-        "fetchedAt": "2026-12-15T04:42:52.440Z"
+        "fetchedAt": "2026-12-16T03:34:29.299Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-12-07. Country totals; subnational locations are not reported by this source."
@@ -2685,18 +2685,18 @@
   "sourceHealth": [
     {
       "sourceId": "drc-insp-sitrep",
-      "status": "Live (validated)",
+      "status": "Stale (last-known-good)",
       "lastSuccessAt": "2026-12-15T04:42:54.448Z"
     },
     {
       "sourceId": "who-acute-event",
       "status": "Live (validated)",
-      "lastSuccessAt": "2026-12-15T04:42:54.448Z"
+      "lastSuccessAt": "2026-12-16T03:34:30.422Z"
     },
     {
       "sourceId": "who-afro-weekly",
       "status": "Live (validated)",
-      "lastSuccessAt": "2026-12-15T04:42:54.448Z"
+      "lastSuccessAt": "2026-12-16T03:34:30.422Z"
     }
   ]
 }

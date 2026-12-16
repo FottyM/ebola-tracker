@@ -1,12 +1,12 @@
 /** @type {import('../../server/etl.js').DynamicOutbreakState} */
 export const defaultOutbreakData = {
-  status: "current",
+  status: "partial",
   summary: {
-    totalCases: 13190,
-    totalDeaths: 6580,
+    totalCases: 13241,
+    totalDeaths: 6602,
     overallCfr: "49.9%",
     affectedCountriesCount: 5,
-    lastUpdated: "2026-12-15T04:42:54.448Z",
+    lastUpdated: "2026-12-16T03:34:30.421Z",
     lastReportDate: "2026-12-13",
   },
   locations: [
@@ -1458,7 +1458,7 @@ export const defaultOutbreakData = {
       status: "Active Portal",
     },
   },
-  snapshotId: "snapshot-2026-12-11-1797309774448",
+  snapshotId: "snapshot-2026-12-12-1797392070421-partial",
 };
 
 export default defaultOutbreakData;
