@@ -1,6 +1,6 @@
 /** @type {import('../../server/etl.js').DynamicOutbreakState} */
 export const defaultOutbreakData = {
-  status: "current",
+  status: "stale",
   summary: {
     totalCases: 13309,
     totalDeaths: 6639,
@@ -1433,7 +1433,7 @@ export const defaultOutbreakData = {
       status: "Active Portal",
     },
   },
-  snapshotId: "snapshot-2026-12-13-1797433901655",
+  snapshotId: "snapshot-2026-12-13-1797433901655-stale",
 };
 
 export default defaultOutbreakData;

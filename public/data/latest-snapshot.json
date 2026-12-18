@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "snapshotId": "snapshot-2026-12-13-1797433901655",
-  "status": "current",
+  "snapshotId": "snapshot-2026-12-13-1797433901655-stale",
+  "status": "stale",
   "scheduledCadenceMinutes": 240,
   "generatedAt": "2026-12-16T15:11:41.655Z",
   "summary": {
@@ -2646,17 +2646,17 @@
   "sourceHealth": [
     {
       "sourceId": "drc-insp-sitrep",
-      "status": "Live (validated)",
+      "status": "Stale (last-known-good)",
       "lastSuccessAt": "2026-12-16T15:11:41.655Z"
     },
     {
       "sourceId": "who-acute-event",
-      "status": "Live (validated)",
+      "status": "Stale (last-known-good)",
       "lastSuccessAt": "2026-12-16T15:11:41.655Z"
     },
     {
       "sourceId": "who-afro-weekly",
-      "status": "Live (validated)",
+      "status": "Stale (last-known-good)",
       "lastSuccessAt": "2026-12-16T15:11:41.655Z"
     }
   ]
