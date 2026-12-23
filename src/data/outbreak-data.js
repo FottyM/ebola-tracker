@@ -1,12 +1,12 @@
 /** @type {import('../../server/etl.js').DynamicOutbreakState} */
 export const defaultOutbreakData = {
-  status: "partial",
+  status: "current",
   summary: {
-    totalCases: 13668,
-    totalDeaths: 6847,
+    totalCases: 13740,
+    totalDeaths: 6883,
     overallCfr: "50.1%",
     affectedCountriesCount: 5,
-    lastUpdated: "2026-12-23T00:14:28.012Z",
+    lastUpdated: "2026-12-23T11:16:39.521Z",
     lastReportDate: "2026-12-21",
   },
   locations: [
@@ -16,15 +16,15 @@ export const defaultOutbreakData = {
       region: "Ituri",
       province: "Ituri",
       geographicPrecision: "province",
-      cases: 8723,
-      newCases: 25,
-      deaths: 4170,
+      cases: 8746,
+      newCases: 23,
+      deaths: 4182,
       cfr: 47.8,
       status: "New cases reported",
       center: [1.7, 29.9],
       classification: "affected",
       sourceUrl: "https://sante.gouv.cd/documents/sitreps",
-      lastReported: "2026-12-19",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -32,15 +32,15 @@ export const defaultOutbreakData = {
       region: "Nord-Kivu",
       province: "Nord-Kivu",
       geographicPrecision: "province",
-      cases: 4150,
-      newCases: 46,
-      deaths: 2373,
-      cfr: 57.2,
+      cases: 4198,
+      newCases: 48,
+      deaths: 2397,
+      cfr: 57.1,
       status: "New cases reported",
       center: [-0.79, 29.05],
       classification: "affected",
       sourceUrl: "https://sante.gouv.cd/documents/sitreps",
-      lastReported: "2026-12-19",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -48,15 +48,15 @@ export const defaultOutbreakData = {
       region: "Haut-Uele",
       province: "Haut-Uele",
       geographicPrecision: "province",
-      cases: 614,
-      newCases: 0,
+      cases: 615,
+      newCases: 1,
       deaths: 254,
-      cfr: 41.4,
-      status: "Confirmed cases reported",
+      cfr: 41.3,
+      status: "New cases reported",
       center: [3.33, 27.99],
       classification: "affected",
       sourceUrl: "https://sante.gouv.cd/documents/sitreps",
-      lastReported: "2026-12-19",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -72,7 +72,7 @@ export const defaultOutbreakData = {
       center: [0.52, 25.19],
       classification: "affected",
       sourceUrl: "https://sante.gouv.cd/documents/sitreps",
-      lastReported: "2026-12-19",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -88,7 +88,7 @@ export const defaultOutbreakData = {
       center: [-2.51, 28.86],
       classification: "affected",
       sourceUrl: "https://sante.gouv.cd/documents/sitreps",
-      lastReported: "2026-12-19",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -104,7 +104,7 @@ export const defaultOutbreakData = {
       center: [2.8, 24.74],
       classification: "affected",
       sourceUrl: "https://sante.gouv.cd/documents/sitreps",
-      lastReported: "2026-12-19",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -120,7 +120,7 @@ export const defaultOutbreakData = {
       center: [3.25, 19.78],
       classification: "affected",
       sourceUrl: "https://sante.gouv.cd/documents/sitreps",
-      lastReported: "2026-12-19",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -136,7 +136,7 @@ export const defaultOutbreakData = {
       center: [-4.0415, 21.7454],
       classification: "affected",
       sourceUrl: "https://sante.gouv.cd/documents/sitreps",
-      lastReported: "2026-12-19",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -152,8 +152,8 @@ export const defaultOutbreakData = {
       center: [1.7, 29.9],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -169,8 +169,8 @@ export const defaultOutbreakData = {
       center: [2.87, 30.84],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -179,15 +179,15 @@ export const defaultOutbreakData = {
       province: "Ituri",
       geographicPrecision: "health-zone",
       cases: 12,
-      newCases: 1,
+      newCases: 0,
       deaths: 3,
       cfr: 25,
-      status: "New cases reported",
+      status: "Confirmed cases reported",
       center: [3.02, 30.71],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -203,8 +203,8 @@ export const defaultOutbreakData = {
       center: [2.48, 30.85],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -220,8 +220,8 @@ export const defaultOutbreakData = {
       center: [1.75, 30.15],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -237,8 +237,8 @@ export const defaultOutbreakData = {
       center: [1.02, 30.01],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -246,16 +246,16 @@ export const defaultOutbreakData = {
       region: "Bunia",
       province: "Ituri",
       geographicPrecision: "health-zone",
-      cases: 2302,
+      cases: 2310,
       newCases: 8,
-      deaths: 856,
+      deaths: 859,
       cfr: 37.2,
       status: "New cases reported",
       center: [1.56, 30.25],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -271,8 +271,8 @@ export const defaultOutbreakData = {
       center: [1.7, 29.9],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -288,8 +288,8 @@ export const defaultOutbreakData = {
       center: [1.78, 30.52],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -305,8 +305,8 @@ export const defaultOutbreakData = {
       center: [1.98, 30.62],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -322,8 +322,8 @@ export const defaultOutbreakData = {
       center: [1.24, 30.22],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -339,8 +339,8 @@ export const defaultOutbreakData = {
       center: [2.25, 30.38],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -356,8 +356,8 @@ export const defaultOutbreakData = {
       center: [1.82, 30.11],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -373,8 +373,8 @@ export const defaultOutbreakData = {
       center: [1.38, 29.78],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -382,16 +382,16 @@ export const defaultOutbreakData = {
       region: "Lita",
       province: "Ituri",
       geographicPrecision: "health-zone",
-      cases: 393,
-      newCases: 0,
+      cases: 394,
+      newCases: 1,
       deaths: 195,
-      cfr: 49.6,
-      status: "Confirmed cases reported",
+      cfr: 49.5,
+      status: "New cases reported",
       center: [1.68, 30.65],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -407,8 +407,8 @@ export const defaultOutbreakData = {
       center: [2.18, 30.91],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -424,8 +424,8 @@ export const defaultOutbreakData = {
       center: [1.32, 29.62],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -441,8 +441,8 @@ export const defaultOutbreakData = {
       center: [2.3, 30.98],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -450,16 +450,16 @@ export const defaultOutbreakData = {
       region: "Mambasa",
       province: "Ituri",
       geographicPrecision: "health-zone",
-      cases: 230,
-      newCases: 7,
-      deaths: 136,
-      cfr: 59.1,
+      cases: 233,
+      newCases: 3,
+      deaths: 140,
+      cfr: 60.1,
       status: "New cases reported",
       center: [1.36, 29.05],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -467,16 +467,16 @@ export const defaultOutbreakData = {
       region: "Mandima",
       province: "Ituri",
       geographicPrecision: "health-zone",
-      cases: 814,
+      cases: 817,
       newCases: 3,
-      deaths: 403,
-      cfr: 49.5,
+      deaths: 404,
+      cfr: 49.4,
       status: "New cases reported",
       center: [1.35, 29.42],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -484,16 +484,16 @@ export const defaultOutbreakData = {
       region: "Mangala",
       province: "Ituri",
       geographicPrecision: "health-zone",
-      cases: 512,
-      newCases: 0,
-      deaths: 206,
-      cfr: 40.2,
-      status: "Confirmed cases reported",
+      cases: 513,
+      newCases: 1,
+      deaths: 207,
+      cfr: 40.4,
+      status: "New cases reported",
       center: [1.7, 29.9],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -501,16 +501,16 @@ export const defaultOutbreakData = {
       region: "Mongbwalu",
       province: "Ituri",
       geographicPrecision: "health-zone",
-      cases: 772,
-      newCases: 0,
-      deaths: 389,
-      cfr: 50.4,
-      status: "Confirmed cases reported",
+      cases: 773,
+      newCases: 1,
+      deaths: 390,
+      cfr: 50.5,
+      status: "New cases reported",
       center: [1.95, 30.04],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -518,16 +518,16 @@ export const defaultOutbreakData = {
       region: "Nia-Nia",
       province: "Ituri",
       geographicPrecision: "health-zone",
-      cases: 351,
-      newCases: 0,
+      cases: 352,
+      newCases: 1,
       deaths: 210,
-      cfr: 59.8,
-      status: "Confirmed cases reported",
+      cfr: 59.7,
+      status: "New cases reported",
       center: [1.42, 27.98],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -535,16 +535,16 @@ export const defaultOutbreakData = {
       region: "Nizi",
       province: "Ituri",
       geographicPrecision: "health-zone",
-      cases: 952,
-      newCases: 1,
-      deaths: 365,
-      cfr: 38.3,
+      cases: 955,
+      newCases: 3,
+      deaths: 367,
+      cfr: 38.4,
       status: "New cases reported",
       center: [1.72, 30.31],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -560,8 +560,8 @@ export const defaultOutbreakData = {
       center: [1.37, 30.12],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -577,8 +577,8 @@ export const defaultOutbreakData = {
       center: [1.7, 29.9],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -586,16 +586,16 @@ export const defaultOutbreakData = {
       region: "Rwampara",
       province: "Ituri",
       geographicPrecision: "health-zone",
-      cases: 1352,
-      newCases: 5,
+      cases: 1354,
+      newCases: 2,
       deaths: 535,
-      cfr: 39.6,
+      cfr: 39.5,
       status: "New cases reported",
       center: [1.51, 30.18],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -611,8 +611,8 @@ export const defaultOutbreakData = {
       center: [1.65, 30.48],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -620,16 +620,16 @@ export const defaultOutbreakData = {
       region: "Beni",
       province: "Nord-Kivu",
       geographicPrecision: "health-zone",
-      cases: 1460,
-      newCases: 17,
-      deaths: 955,
-      cfr: 65.4,
+      cases: 1481,
+      newCases: 21,
+      deaths: 964,
+      cfr: 65.1,
       status: "New cases reported",
       center: [0.49, 29.47],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -645,8 +645,8 @@ export const defaultOutbreakData = {
       center: [-0.79, 29.05],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -654,16 +654,16 @@ export const defaultOutbreakData = {
       region: "Butembo",
       province: "Nord-Kivu",
       geographicPrecision: "health-zone",
-      cases: 393,
-      newCases: 0,
-      deaths: 243,
-      cfr: 61.8,
-      status: "Confirmed cases reported",
+      cases: 394,
+      newCases: 1,
+      deaths: 245,
+      cfr: 62.2,
+      status: "New cases reported",
       center: [0.13, 29.28],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -679,8 +679,8 @@ export const defaultOutbreakData = {
       center: [-1.68, 29.23],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -688,16 +688,16 @@ export const defaultOutbreakData = {
       region: "Kalunguta",
       province: "Nord-Kivu",
       geographicPrecision: "health-zone",
-      cases: 172,
-      newCases: 2,
+      cases: 179,
+      newCases: 7,
       deaths: 83,
-      cfr: 48.3,
+      cfr: 46.4,
       status: "New cases reported",
       center: [0.3, 29.35],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -705,16 +705,16 @@ export const defaultOutbreakData = {
       region: "Katwa",
       province: "Nord-Kivu",
       geographicPrecision: "health-zone",
-      cases: 798,
-      newCases: 1,
-      deaths: 524,
-      cfr: 65.7,
+      cases: 800,
+      newCases: 2,
+      deaths: 527,
+      cfr: 65.9,
       status: "New cases reported",
       center: [0.11, 29.32],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -730,8 +730,8 @@ export const defaultOutbreakData = {
       center: [-0.62, 29.18],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -740,15 +740,15 @@ export const defaultOutbreakData = {
       province: "Nord-Kivu",
       geographicPrecision: "health-zone",
       cases: 83,
-      newCases: 1,
+      newCases: 0,
       deaths: 32,
       cfr: 38.6,
-      status: "New cases reported",
+      status: "Confirmed cases reported",
       center: [-0.02, 29.45],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -764,8 +764,8 @@ export const defaultOutbreakData = {
       center: [-0.79, 29.05],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -781,8 +781,8 @@ export const defaultOutbreakData = {
       center: [-0.15, 29.23],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -790,16 +790,16 @@ export const defaultOutbreakData = {
       region: "Mabalako",
       province: "Nord-Kivu",
       geographicPrecision: "health-zone",
-      cases: 202,
-      newCases: 2,
-      deaths: 75,
-      cfr: 37.1,
+      cases: 203,
+      newCases: 1,
+      deaths: 76,
+      cfr: 37.4,
       status: "New cases reported",
       center: [0.42, 29.25],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -815,8 +815,8 @@ export const defaultOutbreakData = {
       center: [-0.25, 29.28],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -832,8 +832,8 @@ export const defaultOutbreakData = {
       center: [-0.79, 29.05],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -849,8 +849,8 @@ export const defaultOutbreakData = {
       center: [-0.79, 29.05],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -858,16 +858,16 @@ export const defaultOutbreakData = {
       region: "Musienene",
       province: "Nord-Kivu",
       geographicPrecision: "health-zone",
-      cases: 231,
-      newCases: 5,
-      deaths: 117,
+      cases: 233,
+      newCases: 2,
+      deaths: 118,
       cfr: 50.6,
       status: "New cases reported",
       center: [0.03, 29.22],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -875,16 +875,16 @@ export const defaultOutbreakData = {
       region: "Mutwanga",
       province: "Nord-Kivu",
       geographicPrecision: "health-zone",
-      cases: 262,
-      newCases: 11,
-      deaths: 118,
-      cfr: 45,
+      cases: 270,
+      newCases: 8,
+      deaths: 123,
+      cfr: 45.6,
       status: "New cases reported",
       center: [0.33, 29.74],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -892,16 +892,16 @@ export const defaultOutbreakData = {
       region: "Oicha",
       province: "Nord-Kivu",
       geographicPrecision: "health-zone",
-      cases: 263,
-      newCases: 5,
-      deaths: 120,
-      cfr: 45.6,
+      cases: 269,
+      newCases: 6,
+      deaths: 123,
+      cfr: 45.7,
       status: "New cases reported",
       center: [0.7, 29.52],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -910,15 +910,15 @@ export const defaultOutbreakData = {
       province: "Nord-Kivu",
       geographicPrecision: "health-zone",
       cases: 84,
-      newCases: 2,
+      newCases: 0,
       deaths: 29,
       cfr: 34.5,
-      status: "New cases reported",
+      status: "Confirmed cases reported",
       center: [0.08, 29.4],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -934,8 +934,8 @@ export const defaultOutbreakData = {
       center: [3.33, 27.99],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -951,8 +951,8 @@ export const defaultOutbreakData = {
       center: [3.61, 28.56],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -968,8 +968,8 @@ export const defaultOutbreakData = {
       center: [3.33, 27.99],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -985,8 +985,8 @@ export const defaultOutbreakData = {
       center: [2.77, 27.62],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -994,16 +994,16 @@ export const defaultOutbreakData = {
       region: "Watsa",
       province: "Haut-Uele",
       geographicPrecision: "health-zone",
-      cases: 35,
-      newCases: 0,
+      cases: 36,
+      newCases: 1,
       deaths: 8,
-      cfr: 22.9,
-      status: "Confirmed cases reported",
+      cfr: 22.2,
+      status: "New cases reported",
       center: [3.04, 29.53],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -1019,8 +1019,8 @@ export const defaultOutbreakData = {
       center: [3.33, 27.99],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -1036,8 +1036,8 @@ export const defaultOutbreakData = {
       center: [3.33, 27.99],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -1053,8 +1053,8 @@ export const defaultOutbreakData = {
       center: [3.33, 27.99],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -1070,8 +1070,8 @@ export const defaultOutbreakData = {
       center: [0.52, 25.19],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -1087,8 +1087,8 @@ export const defaultOutbreakData = {
       center: [0.52, 25.19],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -1104,8 +1104,8 @@ export const defaultOutbreakData = {
       center: [0.48, 25.17],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -1121,8 +1121,8 @@ export const defaultOutbreakData = {
       center: [0.52, 25.19],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -1138,8 +1138,8 @@ export const defaultOutbreakData = {
       center: [0.52, 25.19],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -1155,8 +1155,8 @@ export const defaultOutbreakData = {
       center: [0.52, 25.19],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -1172,8 +1172,8 @@ export const defaultOutbreakData = {
       center: [0.52, 25.19],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -1189,8 +1189,8 @@ export const defaultOutbreakData = {
       center: [-2.51, 28.86],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -1206,8 +1206,8 @@ export const defaultOutbreakData = {
       center: [2.8, 24.74],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -1223,8 +1223,8 @@ export const defaultOutbreakData = {
       center: [2.8, 24.74],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -1240,8 +1240,8 @@ export const defaultOutbreakData = {
       center: [2.8, 24.74],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -1257,8 +1257,8 @@ export const defaultOutbreakData = {
       center: [2.8, 24.74],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -1274,8 +1274,8 @@ export const defaultOutbreakData = {
       center: [3.25, 19.78],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -1291,8 +1291,8 @@ export const defaultOutbreakData = {
       center: [-4.0415, 21.7454],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Democratic Republic of the Congo",
@@ -1308,8 +1308,8 @@ export const defaultOutbreakData = {
       center: [-4.0415, 21.7454],
       classification: "affected",
       sourceUrl:
-        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf",
-      lastReported: "2026-12-19",
+        "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf",
+      lastReported: "2026-12-20",
     },
     {
       country: "Uganda",
@@ -1433,7 +1433,7 @@ export const defaultOutbreakData = {
       status: "Active Portal",
     },
   },
-  snapshotId: "snapshot-2026-12-18-1797984868012-partial",
+  snapshotId: "snapshot-2026-12-20-1798024599521",
 };
 
 export default defaultOutbreakData;
