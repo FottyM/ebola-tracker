@@ -1,15 +1,15 @@
 {
   "schemaVersion": "1.0.0",
-  "snapshotId": "snapshot-2026-12-19-1797904810250",
-  "status": "current",
+  "snapshotId": "snapshot-2026-12-18-1797984868012-partial",
+  "status": "partial",
   "scheduledCadenceMinutes": 240,
-  "generatedAt": "2026-12-22T02:00:10.250Z",
+  "generatedAt": "2026-12-23T00:14:28.012Z",
   "summary": {
     "totalCases": 13668,
     "totalDeaths": 6847,
     "overallCfr": "50.1%",
     "affectedCountriesCount": 5,
-    "lastReportDate": "2026-12-20"
+    "lastReportDate": "2026-12-21"
   },
   "observations": [
     {
@@ -2513,7 +2513,7 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-07-21",
         "publishedAt": null,
-        "fetchedAt": "2026-12-22T02:00:08.921Z"
+        "fetchedAt": "2026-12-23T00:14:26.863Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-07-21. Country totals; subnational locations are not reported by this source."
@@ -2542,13 +2542,13 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-07-06",
         "publishedAt": null,
-        "fetchedAt": "2026-12-22T02:00:08.921Z"
+        "fetchedAt": "2026-12-23T00:14:26.863Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-07-06. Country totals; subnational locations are not reported by this source."
     },
     {
-      "id": "KEN:National:2026-12-20",
+      "id": "KEN:National:2026-12-21",
       "geographicPrecision": "country",
       "country": {
         "iso3": "KEN",
@@ -2566,15 +2566,15 @@
         "sourceId": "who-acute-event",
         "publisher": "World Health Organization",
         "sourceUrl": "https://www.who.int/emergencies/alert-and-response",
-        "recordIdentifier": "KEN-2026-12-20"
+        "recordIdentifier": "KEN-2026-12-21"
       },
       "timestamps": {
-        "sourceUpdatedAt": "2026-12-20",
+        "sourceUpdatedAt": "2026-12-21",
         "publishedAt": null,
-        "fetchedAt": "2026-12-22T02:00:08.921Z"
+        "fetchedAt": "2026-12-23T00:14:26.863Z"
       },
       "classification": "affected",
-      "note": "WHO country report as of 2026-12-20. Country totals; subnational locations are not reported by this source."
+      "note": "WHO country report as of 2026-12-21. Country totals; subnational locations are not reported by this source."
     },
     {
       "id": "NGA:National:2026-12-07",
@@ -2600,7 +2600,7 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-12-07",
         "publishedAt": null,
-        "fetchedAt": "2026-12-22T02:00:08.921Z"
+        "fetchedAt": "2026-12-23T00:14:26.863Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-12-07. Country totals; subnational locations are not reported by this source."
@@ -2646,18 +2646,18 @@
   "sourceHealth": [
     {
       "sourceId": "drc-insp-sitrep",
-      "status": "Live (validated)",
+      "status": "Stale (last-known-good)",
       "lastSuccessAt": "2026-12-22T02:00:10.250Z"
     },
     {
       "sourceId": "who-acute-event",
       "status": "Live (validated)",
-      "lastSuccessAt": "2026-12-22T02:00:10.250Z"
+      "lastSuccessAt": "2026-12-23T00:14:28.012Z"
     },
     {
       "sourceId": "who-afro-weekly",
       "status": "Live (validated)",
-      "lastSuccessAt": "2026-12-22T02:00:10.250Z"
+      "lastSuccessAt": "2026-12-23T00:14:28.012Z"
     }
   ]
 }

@@ -1,13 +1,13 @@
 /** @type {import('../../server/etl.js').DynamicOutbreakState} */
 export const defaultOutbreakData = {
-  status: "current",
+  status: "partial",
   summary: {
     totalCases: 13668,
     totalDeaths: 6847,
     overallCfr: "50.1%",
     affectedCountriesCount: 5,
-    lastUpdated: "2026-12-22T02:00:10.250Z",
-    lastReportDate: "2026-12-20",
+    lastUpdated: "2026-12-23T00:14:28.012Z",
+    lastReportDate: "2026-12-21",
   },
   locations: [
     {
@@ -1353,8 +1353,8 @@ export const defaultOutbreakData = {
       center: [0.1764, 37.8877],
       classification: "affected",
       sourceUrl: "https://www.who.int/emergencies/alert-and-response",
-      lastReported: "2026-12-20",
-      note: "WHO country report as of 2026-12-20. Country totals; subnational locations are not reported by this source.",
+      lastReported: "2026-12-21",
+      note: "WHO country report as of 2026-12-21. Country totals; subnational locations are not reported by this source.",
     },
     {
       country: "Nigeria",
@@ -1433,7 +1433,7 @@ export const defaultOutbreakData = {
       status: "Active Portal",
     },
   },
-  snapshotId: "snapshot-2026-12-19-1797904810250",
+  snapshotId: "snapshot-2026-12-18-1797984868012-partial",
 };
 
 export default defaultOutbreakData;
