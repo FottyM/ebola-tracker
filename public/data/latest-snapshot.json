@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
-  "snapshotId": "snapshot-2026-12-20-1798070541912",
-  "status": "current",
+  "snapshotId": "snapshot-2026-12-20-1798177467076-partial",
+  "status": "partial",
   "scheduledCadenceMinutes": 240,
-  "generatedAt": "2026-12-24T00:02:21.912Z",
+  "generatedAt": "2026-12-25T05:44:27.076Z",
   "summary": {
     "totalCases": 13740,
     "totalDeaths": 6883,
@@ -2513,7 +2513,7 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-07-21",
         "publishedAt": null,
-        "fetchedAt": "2026-12-24T00:02:20.862Z"
+        "fetchedAt": "2026-12-25T05:44:26.422Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-07-21. Country totals; subnational locations are not reported by this source."
@@ -2542,7 +2542,7 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-07-06",
         "publishedAt": null,
-        "fetchedAt": "2026-12-24T00:02:20.862Z"
+        "fetchedAt": "2026-12-25T05:44:26.422Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-07-06. Country totals; subnational locations are not reported by this source."
@@ -2571,7 +2571,7 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-12-22",
         "publishedAt": null,
-        "fetchedAt": "2026-12-24T00:02:20.862Z"
+        "fetchedAt": "2026-12-25T05:44:26.422Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-12-22. Country totals; subnational locations are not reported by this source."
@@ -2600,20 +2600,13 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-12-07",
         "publishedAt": null,
-        "fetchedAt": "2026-12-24T00:02:20.862Z"
+        "fetchedAt": "2026-12-25T05:44:26.422Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-12-07. Country totals; subnational locations are not reported by this source."
     }
   ],
   "epiCurve": [
-    {
-      "week": "W19",
-      "reportingDate": "2026-09-20",
-      "weeklyCases": 475,
-      "weeklyDeaths": 222,
-      "sourceUrl": "https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-bundibugyo-virus-disease-outbreak-4"
-    },
     {
       "week": "W23",
       "reportingDate": "2026-10-19",
@@ -2646,18 +2639,18 @@
   "sourceHealth": [
     {
       "sourceId": "drc-insp-sitrep",
-      "status": "Live (validated)",
+      "status": "Stale (last-known-good)",
       "lastSuccessAt": "2026-12-24T00:02:21.912Z"
     },
     {
       "sourceId": "who-acute-event",
       "status": "Live (validated)",
-      "lastSuccessAt": "2026-12-24T00:02:21.912Z"
+      "lastSuccessAt": "2026-12-25T05:44:27.076Z"
     },
     {
       "sourceId": "who-afro-weekly",
       "status": "Live (validated)",
-      "lastSuccessAt": "2026-12-24T00:02:21.912Z"
+      "lastSuccessAt": "2026-12-25T05:44:27.076Z"
     }
   ]
 }

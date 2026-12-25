@@ -1,12 +1,12 @@
 /** @type {import('../../server/etl.js').DynamicOutbreakState} */
 export const defaultOutbreakData = {
-  status: "current",
+  status: "partial",
   summary: {
     totalCases: 13740,
     totalDeaths: 6883,
     overallCfr: "50.1%",
     affectedCountriesCount: 5,
-    lastUpdated: "2026-12-24T00:02:21.912Z",
+    lastUpdated: "2026-12-25T05:44:27.076Z",
     lastReportDate: "2026-12-22",
   },
   locations: [
@@ -1374,14 +1374,6 @@ export const defaultOutbreakData = {
   ],
   epiCurve: [
     {
-      week: "W19",
-      reportingDate: "2026-09-20",
-      weeklyCases: 475,
-      weeklyDeaths: 222,
-      sourceUrl:
-        "https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-bundibugyo-virus-disease-outbreak-4",
-    },
-    {
       week: "W23",
       reportingDate: "2026-10-19",
       weeklyCases: 572,
@@ -1433,7 +1425,7 @@ export const defaultOutbreakData = {
       status: "Active Portal",
     },
   },
-  snapshotId: "snapshot-2026-12-20-1798070541912",
+  snapshotId: "snapshot-2026-12-20-1798177467076-partial",
 };
 
 export default defaultOutbreakData;
