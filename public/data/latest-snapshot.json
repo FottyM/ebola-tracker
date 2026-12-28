@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
-  "snapshotId": "snapshot-2026-12-24-1798347480468",
-  "status": "current",
+  "snapshotId": "snapshot-2026-12-20-1798435733697-partial",
+  "status": "partial",
   "scheduledCadenceMinutes": 240,
-  "generatedAt": "2026-12-27T04:58:00.468Z",
+  "generatedAt": "2026-12-28T05:28:53.697Z",
   "summary": {
     "totalCases": 13977,
     "totalDeaths": 7025,
@@ -2513,7 +2513,7 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-07-21",
         "publishedAt": null,
-        "fetchedAt": "2026-12-27T04:57:59.493Z"
+        "fetchedAt": "2026-12-28T05:28:52.581Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-07-21. Country totals; subnational locations are not reported by this source."
@@ -2542,7 +2542,7 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-07-06",
         "publishedAt": null,
-        "fetchedAt": "2026-12-27T04:57:59.493Z"
+        "fetchedAt": "2026-12-28T05:28:52.581Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-07-06. Country totals; subnational locations are not reported by this source."
@@ -2571,7 +2571,7 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-12-22",
         "publishedAt": null,
-        "fetchedAt": "2026-12-27T04:57:59.493Z"
+        "fetchedAt": "2026-12-28T05:28:52.581Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-12-22. Country totals; subnational locations are not reported by this source."
@@ -2600,7 +2600,7 @@
       "timestamps": {
         "sourceUpdatedAt": "2026-12-07",
         "publishedAt": null,
-        "fetchedAt": "2026-12-27T04:57:59.493Z"
+        "fetchedAt": "2026-12-28T05:28:52.581Z"
       },
       "classification": "affected",
       "note": "WHO country report as of 2026-12-07. Country totals; subnational locations are not reported by this source."
@@ -2639,18 +2639,18 @@
   "sourceHealth": [
     {
       "sourceId": "drc-insp-sitrep",
-      "status": "Live (validated)",
+      "status": "Stale (last-known-good)",
       "lastSuccessAt": "2026-12-27T04:58:00.468Z"
     },
     {
       "sourceId": "who-acute-event",
       "status": "Live (validated)",
-      "lastSuccessAt": "2026-12-27T04:58:00.468Z"
+      "lastSuccessAt": "2026-12-28T05:28:53.697Z"
     },
     {
       "sourceId": "who-afro-weekly",
       "status": "Live (validated)",
-      "lastSuccessAt": "2026-12-27T04:58:00.468Z"
+      "lastSuccessAt": "2026-12-28T05:28:53.697Z"
     }
   ]
 }
